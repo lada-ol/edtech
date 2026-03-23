@@ -1,0 +1,13 @@
+segment,company_count_actual,revenue_actual
+Large_High_Active,6,1850000
+Large_Medium_Active,3,680000
+Large_Medium_Inactive,2,0
+Medium_High_Active,9,1850000
+Medium_Medium_Active,7,1050000
+Medium_Low_Active,2,180000
+Medium_Low_Inactive,1,0
+Small_High_Active,1,150000
+Small_Medium_Active,5,420000
+Small_Low_Active,14,980000
+Small_Low_Inactive,2,0
+Other,27,0
